@@ -1,0 +1,84 @@
+duration: 4.5
+sample_rate: 48000
+channels: 2
+
+soundscape:
+  kind: rain_storm
+  gain_db: -15.0
+
+room:
+  preset: alley_slapback
+  wet_mix: 0.26
+
+foley:
+  - at: 0.20
+    sfx: footstep_water
+    params: {gait: run, intensity: 0.95}
+    pan: -0.55
+    distance_m: 2.2
+    variation: 0
+    pitch_jitter_st: 0.45
+    gain_db: -3.5
+  - at: 0.54
+    sfx: footstep_water
+    params: {gait: run, intensity: 1.0}
+    pan: -0.25
+    distance_m: 2.0
+    variation: 1
+    pitch_jitter_st: 0.45
+    gain_db: -3.8
+  - at: 0.88
+    sfx: footstep_water
+    params: {gait: run, intensity: 1.05}
+    pan: 0.05
+    distance_m: 1.8
+    variation: 2
+    pitch_jitter_st: 0.45
+    gain_db: -3.2
+  - at: 1.22
+    sfx: footstep_water
+    params: {gait: run, intensity: 1.0}
+    pan: 0.35
+    distance_m: 1.9
+    variation: 3
+    pitch_jitter_st: 0.45
+    gain_db: -3.6
+  - at: 1.35
+    sfx: cloth_whoosh
+    pan: 0.30
+    gain_db: -7.0
+
+sfx:
+  - at: 1.55
+    sfx: sword_unsheathe
+    pan: 0.25
+    distance_m: 1.6
+    gain_db: -2.0
+  - at: 2.15
+    sfx: door_metal_clang
+    pan: -0.15
+    distance_m: 2.6
+    gain_db: -1.5
+  - at: 2.60
+    sfx: thunder_crack
+    pan: -0.20
+    distance_m: 9.0
+    gain_db: -4.0
+
+cinema_fx:
+  - at: 0.00
+    sfx: tension_riser
+    duration: 2.15
+    gain_db: -10.5
+  - at: 2.15
+    sfx: sub_boom
+    gain_db: -3.5
+
+mastering:
+  preset: cinema_stream
+  loudnorm_mode: two_pass
+  duck_dialogue_db: -6.0
+  soft_knee_compressor:
+    enabled: true
+    threshold_db: -12.0
+    ratio: 2.2

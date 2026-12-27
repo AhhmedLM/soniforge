@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soniforge"
+version = "1.0.0"
+description = "Headless AI-native cinematic SFX, Foley, Soundscape, 3D Acoustics, Voice FX & Mastering engine — standalone or natively paired with CineForge."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [
+    { name = "SoniForge Contributors" }
+]
+keywords = [
+    "audio",
+    "sfx",
+    "foley",
+    "sound-design",
+    "dsp",
+    "physical-modeling",
+    "soundscape",
+    "reverb",
+    "mastering",
+    "lufs",
+    "ai-agent",
+    "cineforge",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Sound/Audio",
+    "Topic :: Multimedia :: Sound/Audio :: Sound Synthesis",
+]
+dependencies = [
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "Pillow>=10.0.0",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "ruff>=0.4.0",
+]
+
+[project.scripts]
+soniforge = "soniforge.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/AhhmedLM/soniforge"
+Repository = "https://github.com/AhhmedLM/soniforge"
+Issues = "https://github.com/AhhmedLM/soniforge/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501"]

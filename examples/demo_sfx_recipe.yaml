@@ -1,0 +1,55 @@
+name: heavy_vault_bolt
+sample_rate: 48000
+channels: 2
+room_preset: metal_corridor
+room_mix: 0.28
+variations: 3
+pitch_jitter_st: 0.40
+timbre_jitter: 0.08
+layers:
+  - role: transient
+    generator: noise_band
+    delay_ms: 0.0
+    duration_s: 0.055
+    gain_db: -2.0
+    params:
+      color: white
+      low_hz: 1600
+      high_hz: 9000
+    envelope:
+      attack_ms: 0.4
+      tau_ms: 12.0
+  - role: body
+    generator: modal
+    delay_ms: 3.0
+    duration_s: 0.55
+    gain_db: 0.0
+    params:
+      base_hz: 245.0
+      material: steel
+      decay_s: 0.24
+      brightness: 0.82
+    saturation: 0.30
+  - role: sub
+    generator: pitch_drop
+    delay_ms: 0.0
+    duration_s: 0.36
+    gain_db: -1.0
+    params:
+      start_hz: 150.0
+      end_hz: 36.0
+      sweep_ms: 32.0
+      decay_ms: 145.0
+      drive: 1.7
+  - role: tail
+    generator: granular
+    delay_ms: 22.0
+    duration_s: 0.45
+    gain_db: -7.5
+    params:
+      grain_count: 22
+      grain_min_ms: 5.0
+      grain_max_ms: 18.0
+      low_hz: 900.0
+      high_hz: 5800.0
+      material: steel
